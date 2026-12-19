@@ -1,4 +1,4 @@
-```dart
+
 /// Get a free key from https://www.themoviedb.org/settings/api
 /// You can also pass it when running:
 /// flutter run --dart-define=TMDB_API_KEY=your_key
@@ -13,5 +13,5 @@ const String tmdbImageBaseUrl = 'https://image.tmdb.org/t/p/w500';
 const String prefsLoggedInKey = 'logged_in';
 const String prefsFavoritesKey = 'favorites';
 const String prefsDarkModeKey = 'dark_mode';
-```
+
 
